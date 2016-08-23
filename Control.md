@@ -19,3 +19,10 @@ The action is the add of these operations.
 
 #Why PID?
 Proportional is the most common technique to correct the Error, if Kp has an high value, the system will have a fast response, but if the control have a too high value the system will have a [damping response](https://en.wikipedia.org/wiki/Transient_response)
+
+To avoid this, the Derivative brakes the system if the system have a high Error difference between two measures.
+It means that if the system has an high velocity (velocity is the derivative of the error) and the error is low, the system will brake.
+
+The integral is used to compensate the error caused by perturbations, the Integral solves the problem of the small errors that the Proportional can not solve it.
+
+More information at [Wikipedia](https://en.wikipedia.org/wiki/PID_controller)
