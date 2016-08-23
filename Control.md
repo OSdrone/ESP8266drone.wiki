@@ -1,0 +1,21 @@
+#How is a control system?
+
+We can use [Wikipedia](https://en.wikipedia.org/wiki/Control_engineering), but to sum up, the control must obtain the measure of the system ( like the angle of position at this case ), after the control calculates the action that has to be aplied on the actuators (The motors at this case).
+
+#What does PID mean?
+The PID is a system control topology, it is a way to calculate the action, it is very used at industrial processes as is very easy to adjust and you do not need know the process with precission.
+
+PID only has 3 parameters to adjust, Proportional, Derivative and Integral.
+
+#How does PID work?
+The first concept is "Error", which is the difference between the Reference (The value that we want) and the measure exit (The value that the system has)     
+
+The PID works using this Error, it does: 
+Proportional: Multiply the Error by a constant, we call it Kp.
+Derivative: Multiply the derivative of Error by a constant, we call it Kv.
+Integral: Multiply the integral of Error by a constant, we call it Ki.
+
+The action is the add of these operations.
+
+#Why PID?
+Proportional is the most common technique to correct the Error, if Kp has an high value, the system will have a fast response, but if the control have a too high value the system will have a [damping response](https://en.wikipedia.org/wiki/Transient_response)
