@@ -27,5 +27,10 @@ The integral is used to compensate the error caused by perturbations, the Integr
 
 More information at [Wikipedia](https://en.wikipedia.org/wiki/PID_controller)
 
+#PI-D
+We are going to use a variant of the classical PID, We are not going to derivate the error, we are going to use the derivate of the angular position, (the angular velocity).
+
+The reason is the next, if the reference changes, the derivate of the error will show an spike. This spike can cause problems at controlling, using the derivate of position we can avoid these problems.
+
 #Digital implementation
 Building...
