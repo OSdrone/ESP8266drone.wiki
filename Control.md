@@ -26,3 +26,6 @@ It means that if the system has an high velocity (velocity is the derivative of 
 The integral is used to compensate the error caused by perturbations, the Integral solves the problem of the small errors that the Proportional can not solve it.
 
 More information at [Wikipedia](https://en.wikipedia.org/wiki/PID_controller)
+
+#Digital implementation
+Building...
